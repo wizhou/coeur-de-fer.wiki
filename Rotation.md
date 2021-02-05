@@ -1,5 +1,3 @@
-# Rotation
-
 Rotation are `<transform-function>`s that can rotate an element. They are used inside a [transform](https://github.com/wizhou/coeur-de-fer/wiki/Transform) property. The following rotation mixins are helper mixin. 
 
 ## rotate()
