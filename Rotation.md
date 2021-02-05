@@ -9,7 +9,7 @@ Rotates an element around a **fixed point on the 2D plane**. [More information](
 - `@a` is the angle of the rotation. A positive angle denotes a clockwise rotation, a negative angle a counter-clockwise one.
 
 ````less
-#coeur-de-fer.rotate(@a = <angle>);
+#coeur-de-fer.rotate(@a = angle);
 ````
 
 ## rotate3d
